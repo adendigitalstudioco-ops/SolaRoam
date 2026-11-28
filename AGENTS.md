@@ -1,0 +1,11 @@
+# Proje: Gezgin Pasaportu (Demo)
+- Gezginler rotalarını kaydeder, turistik noktalardan koleksiyonluk "Anı Kartı" toplar, Solana ile ödeme yapıp gezdikçe daha çok cashback kazanır, gidecekleri ülkenin dilini AI ile prova ederek öğrenir ve hedeflerine Solana üzerinde iddia koyar.
+- BU BİR SUNUM DEMOSUDUR. Backend, gerçek GPS, gerçek Solana, gerçek AI yok. Her şey src/mock altında sahte veriyle çalışır ama gerçek gibi görünür. Arayüz dili TÜRKÇE.
+- Demo şehri: İstanbul (const DEMO_CITY = 'İstanbul' src/config/demo.ts). Demo kullanıcısı: "Elif", Türkiye'den gelen gezgin. Dil modülü varsayılan: İtalyanca (Roma yolculuğu için) ama İstanbul'da gezerken de kullanılır.
+- Açık tema. Ana renk teal-600, vurgu amber-500, arka plan slate-50, yazı slate-800 (okunaklı, yeterli kontrast). rounded-2xl kartlar, hafif shadow, boşluklar ferah.
+- Mobil öncelikli: tüm uygulama 390x844 ölçüsünde bir telefon çerçevesinde çalışır. Masaüstünde ekranın ortasında telefon çerçevesi (rounded-[2.5rem], border, gölge, 390x844) görünür, küçük ekranda (<500px genişlik) çerçeve kalkar ve tam ekran olur. Tüm modal/sheet/fixed elemanlar çerçevenin İÇİNDE kalmalı (çerçeve relative + overflow-hidden, fixed yerine absolute kullan).
+- Alt navigasyon 5 sekme: Keşfet (/), Planlarım (/planlar), Topluluk (/topluluk), Dil & AI (/dil), Pasaport (/pasaport).
+- Dosya yapısı: src/pages, src/components, src/store, src/mock, src/config, src/types, src/utils.
+- Config dosyaları (tek yerden ayarlanır): src/config/cashback.ts (CASHBACK_CONFIG), src/config/staking.ts (STAKING_CONFIG), src/config/rates.ts (sabit kur tablosu), src/config/charities.ts (bağış kurumları).
+- Her ekran kendi dosyasında. Yeni özellik sadece ilgili dosyaları değiştirsin. Gereksiz yorum yazma.
+- Toast/bildirim: uygulama içi üst banner (src/components/InAppBanner.tsx, zustand ile tetiklenir) kullan, push yok.

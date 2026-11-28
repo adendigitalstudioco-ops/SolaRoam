@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-label="Elif profil fotoğrafı">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#D8F3EF"/>
+      <stop offset="1" stop-color="#FBE7C6"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0E7C86"/>
+      <stop offset="1" stop-color="#0A5E66"/>
+    </linearGradient>
+  </defs>
+  <rect width="160" height="160" fill="url(#bg)"/>
+  <circle cx="132" cy="28" r="26" fill="#FFFFFF" opacity="0.35"/>
+  <circle cx="24" cy="136" r="34" fill="#E8A33D" opacity="0.18"/>
+  <path d="M24 160c0-26 20-42 56-42s56 16 56 42Z" fill="url(#top)"/>
+  <path d="M68 108h24v18c0 8-5 13-12 13s-12-5-12-13Z" fill="#E9B98F"/>
+  <ellipse cx="80" cy="72" rx="31" ry="35" fill="#F4CBA3"/>
+  <path d="M49 74c-3-27 11-45 31-45s34 18 31 45c-2-6-4-11-8-15 2 9 2 17-1 24-3-9-7-14-10-16-5 6-18 9-26 6-5-2-8-5-9-9-4 4-6 8-8 10Z" fill="#5B3A2E"/>
+  <path d="M43 70c-4 0-6 5-4 9 2 5 6 7 9 6" fill="#5B3A2E"/>
+  <path d="M117 70c4 0 6 5 4 9-2 5-6 7-9 6" fill="#5B3A2E"/>
+  <circle cx="69" cy="73" r="3.2" fill="#4A322A"/>
+  <circle cx="91" cy="73" r="3.2" fill="#4A322A"/>
+  <path d="M73 88c4 4 10 4 14 0" fill="none" stroke="#C2795C" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="60" cy="84" r="5" fill="#E8A88C" opacity="0.5"/>
+  <circle cx="100" cy="84" r="5" fill="#E8A88C" opacity="0.5"/>
+</svg>
